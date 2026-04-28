@@ -1,0 +1,14 @@
+## Interface: 30300
+## Title: ItemRack - Epoch
+## Version: 4.335
+## Author: Gello - Updated for Epoch by Spit
+## SavedVariables: ItemRackSettings, ItemRackItems, ItemRackEvents
+## SavedVariablesPerCharacter: ItemRackUser
+
+ItemRack.lua
+ItemRack.xml
+ItemRackButtons.lua
+ItemRackButtons.xml
+ItemRackEquip.lua
+ItemRackQueue.lua
+ItemRackEvents.lua
